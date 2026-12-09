@@ -1,0 +1,8 @@
+device,board,module,chip,chip_revision,flash_MB,cpu_MHz
+A,ESP32 development board,ESP32-WROOM-32 class,ESP32-D0WD-V3,3.1,4,240
+B,ESP32 development board,ESP32-WROOM-32 class,ESP32-D0WD-V3,3.1,4,240
+C,ESP32 development board,ESP32-WROOM-32 class,ESP32-D0WD-V3,3.1,4,240
+N,ESP32 development board,ESP32-WROOM-32 class,ESP32-D0WD-V3,3.1,4,240
+O,ESP32 development board,ESP32-WROOM-32 class,ESP32-D0WD-V3,3.1,4,240
+P,ESP32 development board,ESP32-WROOM-32 class,ESP32-D0WD-V3,3.1,4,240
+Q,ESP32 development board,ESP32-WROOM-32 class,ESP32-D0WD-V3,3.1,4,240
