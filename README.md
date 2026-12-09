@@ -1,5 +1,7 @@
 # ESP32 SRAM PUF Dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25003688.svg)](https://doi.org/10.5281/zenodo.25003688)
+
 Power-up readings of the on-chip SRAM of seven ESP32 microcontrollers, collected to study SRAM physical unclonable functions (PUFs). The dataset contains 262,417 readings of 1 KB each, taken between March and October 2026:
 
 - a survey of every on-chip SRAM region (SRAM0, SRAM1, SRAM2, RTC FAST, RTC SLOW), 50 readings per 1 KB window;
@@ -176,6 +178,13 @@ During a validation run in October, each board booted 1,000 times from deep slee
 ## Citation
 
 If you use this dataset, please cite it as given in [`CITATION.cff`](CITATION.cff). GitHub shows a "Cite this repository" button with the same information.
+
+The dataset is archived on Zenodo:
+
+- Version 1.0.0: [10.5281/zenodo.25003689](https://doi.org/10.5281/zenodo.25003689)
+- All versions (always resolves to the latest): [10.5281/zenodo.25003688](https://doi.org/10.5281/zenodo.25003688)
+
+> Wimal, K., Cullen, G., Greaney, P., & Bailey, K. (2026). *ESP32 SRAM PUF Dataset* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25003689
 
 ## Licence
 

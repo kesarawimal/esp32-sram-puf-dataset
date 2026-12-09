@@ -27,6 +27,14 @@ authors:
     orcid: "https://orcid.org/0000-0001-6189-697X"
 repository-code: "https://github.com/kesarawimal/esp32-sram-puf-dataset"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25003688"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25003688"
+    description: "Zenodo, all versions"
+  - type: doi
+    value: "10.5281/zenodo.25003689"
+    description: "Zenodo, version 1.0.0"
 version: "1.0.0"
 date-released: "2026-12-09"
 keywords:
